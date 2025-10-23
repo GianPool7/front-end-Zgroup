@@ -1,25 +1,15 @@
-import logo from './logo.svg';
+import { useState } from "react";
+import StudentForm from "./CreateStudent";
+import StudentList from "./StudentList";
 import './App.css';
 
-function App() {
+export default function App(){
+  const [reload, setReload] = useState(0);
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen bg-gray-100 p-6">
+      <h1 className="text-3xl font-bold text-blue-700 text-center mb-6">ZTRACK - Estudiantes</h1>
+      <StudentForm onSaved={() => setReload(r => r + 1)} />
+      <StudentList key={reload} />
     </div>
   );
 }
-
-export default App;
