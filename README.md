@@ -171,10 +171,10 @@ Integrar Notificaciones (Toast) de éxito/error.
 
 ###  🧾 Autor
 Desarrollado por: Gian Pool
-###  📅 Fecha: Octubre 2025
-###  🏢 Para: ZGROUP — Prueba Técnica Programador Junior
-###  📧 Contacto: gian.pool.dev@gmail.com
-### 💻 GitHub: https://github.com/
+📅 Fecha: Octubre 2025
+🏢 Para: ZGROUP — Prueba Técnica Programador Junior
+📧 Contacto: gian.pool.dev@gmail.com
+💻 GitHub: https://github.com/
 
 
 ---
